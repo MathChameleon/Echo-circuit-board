@@ -1,0 +1,18 @@
+# Fichiers de compilation
+Debug/
+Release/
+
+# Workspace Eclipse / STM32CubeIDE
+.metadata/
+
+# Fichiers temporaires
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+
+# Sauvegardes
+*.bak
+*.tmp
